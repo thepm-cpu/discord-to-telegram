@@ -1,0 +1,10 @@
+# Secret keys - never upload
+.env
+
+# Your live tags - the bot changes this file from Telegram,
+# so keep it out of GitHub (or git pull would clash with it)
+tags.txt
+
+# Python junk
+__pycache__/
+venv/

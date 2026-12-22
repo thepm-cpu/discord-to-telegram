@@ -1,0 +1,12 @@
+[Unit]
+Description=Discord to Telegram alert forwarder
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/discord-to-telegram
+ExecStart=/opt/discord-to-telegram/venv/bin/python /opt/discord-to-telegram/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

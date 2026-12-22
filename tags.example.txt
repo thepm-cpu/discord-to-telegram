@@ -1,0 +1,29 @@
+# =====================================================
+#  YOUR TAGS  -  edit this file any time
+# =====================================================
+#
+#  One tag per line, like this:
+#
+#      TAG = NAME
+#
+#  TAG  = the word the bot looks for in the Discord alert
+#  NAME = what you want to see on Telegram
+#
+#  - Capital or small letters don't matter (ZTRADEZ = ztradez).
+#  - But spelling and spaces DO matter ("X Money" is not "XMoney").
+#  - Add as many lines as you want. 20, 30, 100. No limit.
+#  - To remove a tag, delete its line (or put # in front of it).
+#  - Save the file. The bot picks up the change on the next alert.
+#    No need to restart anything.
+#
+#  EASIER: change tags from Telegram instead of this file.
+#  Send your bot:  /list   /add ZTRADEZ = Discord 1   /remove ZTRADEZ
+#
+# =====================================================
+
+ZTRADEZ = Discord 1
+X Money = Discord 2
+
+# Examples you can switch on later by removing the # :
+# Gold Signals = Discord 3
+# Forex Kings = Discord 4
